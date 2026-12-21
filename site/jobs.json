@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T11:55:48Z",
-  "total_jobs": 42,
+  "last_updated": "2026-12-21T14:52:27Z",
+  "total_jobs": 41,
   "jobs": [
     {
       "company": "Openloophealth",
@@ -11,33 +11,11 @@
       "is_recruiter": false,
       "ats": "Ashby",
       "skill_level": "senior",
-      "scraped_at": "2026-12-19T13:34:11.302276Z",
+      "scraped_at": "2026-12-20T13:49:33.287714Z",
       "source": "automated",
       "slug": "openloophealth-director-pharmacy-accounting-operations-52b60f",
       "first_seen": "2026-12-18T12:26:26Z",
-      "last_seen": "2026-12-20T11:55:48Z",
-      "expired": false
-    },
-    {
-      "company": "Career Opportunities",
-      "company_slug": "cfe0e892-760a-4f34-b732-e6d0be968d4f",
-      "title": "Clinical Pharmacist Quality Assurance & Training Specialist",
-      "location": "Remote Worker - N/A",
-      "remote": true,
-      "coords": null,
-      "url": "https://recruiting.paylocity.com/recruiting/Jobs/Details/4733194",
-      "absolute_url": "https://recruiting.paylocity.com/recruiting/Jobs/Details/4733194",
-      "departments": [],
-      "id": 4733194,
-      "updated_at": "2026-12-14T15:23:04-06:00",
-      "is_recruiter": false,
-      "ats": "Paylocity",
-      "skill_level": "mid",
-      "scraped_at": "2026-12-19T14:11:14.851430Z",
-      "source": "automated",
-      "slug": "career-opportunities-clinical-pharmacist-quality-assurance-training-specialist-9a102a",
-      "first_seen": "2026-12-16T02:10:05Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -57,11 +35,33 @@
       "is_recruiter": false,
       "ats": "Paylocity",
       "skill_level": "senior",
-      "scraped_at": "2026-12-19T14:14:28.658718Z",
+      "scraped_at": "2026-12-20T14:02:21.723546Z",
       "source": "automated",
       "slug": "advi-health-llc-senior-pharmaceutical-policy-advisor-23d164",
       "first_seen": "2026-12-16T02:10:05Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
+      "expired": false
+    },
+    {
+      "company": "Career Opportunities",
+      "company_slug": "cfe0e892-760a-4f34-b732-e6d0be968d4f",
+      "title": "Clinical Pharmacist Quality Assurance & Training Specialist",
+      "location": "Remote Worker - N/A",
+      "remote": true,
+      "coords": null,
+      "url": "https://recruiting.paylocity.com/recruiting/Jobs/Details/4733194",
+      "absolute_url": "https://recruiting.paylocity.com/recruiting/Jobs/Details/4733194",
+      "departments": [],
+      "id": 4733194,
+      "updated_at": "2026-12-14T15:23:04-06:00",
+      "is_recruiter": false,
+      "ats": "Paylocity",
+      "skill_level": "mid",
+      "scraped_at": "2026-12-20T14:08:56.860380Z",
+      "source": "automated",
+      "slug": "career-opportunities-clinical-pharmacist-quality-assurance-training-specialist-9a102a",
+      "first_seen": "2026-12-16T02:10:05Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -374,11 +374,11 @@
       "is_recruiter": false,
       "ats": "Paylocity",
       "skill_level": "mid",
-      "scraped_at": "2026-12-19T14:11:14.851511Z",
+      "scraped_at": "2026-12-20T14:08:56.860471Z",
       "source": "automated",
       "slug": "career-opportunities-clinical-pharmacist-supervisor-rph-supervisor-9166f5",
       "first_seen": "2026-12-09T20:32:44Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -484,11 +484,11 @@
       "is_recruiter": true,
       "ats": "Paylocity",
       "skill_level": "mid",
-      "scraped_at": "2026-12-19T14:14:34.080361Z",
+      "scraped_at": "2026-12-20T13:50:11.031556Z",
       "source": "automated",
       "slug": "visante-consulting-llc-advisor-pharmacy-informatics-technology-pharmit-solutions-87bd02",
       "first_seen": "2026-12-05T15:28:25Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -534,11 +534,11 @@
       "is_recruiter": false,
       "ats": "Lever",
       "skill_level": "mid",
-      "scraped_at": "2026-12-19T13:31:48.108164Z",
+      "scraped_at": "2026-12-20T13:43:02.729297Z",
       "source": "automated",
       "slug": "pointclickcare-us-software-implementation-consultant-clinical-pharmacy-c259f0",
       "first_seen": "2026-12-05T15:28:25Z",
-      "description_html": "<div class=\"section page-centered\" data-qa=\"job-description\"><div>\u00a0</div>\n<div>At PointClickCare our mission is simple: to help providers deliver exceptional care. And that starts with our people. As a leading health tech company that\u2019s founder-led and privately held, we empower our employees to push boundaries, innovate, and shape the future of healthcare.</div>\n<div>\u00a0</div>\n<div>With the largest long-term and post-acute care dataset and a Marketplace of 400+ integrated partners, our platform serves over 30,000 provider organizations, making a real difference in millions of lives. We also reinvest a significant percentage of our revenue back into research and development, ensuring our employees have the resources to innovate and make a lasting impact.\u00a0Recognized by Forbes as a top private cloud company and honored as one of Canada\u2019s Most Admired Corporate Cultures, we offer flexibility, growth opportunities, and meaningful work.\u00a0</div>\n<div>\u00a0</div>\n<div>At PointClickCare, we empower our people to be the architects of a smarter healthcare future; one that is human-first and accelerated by AI to create meaningful and lasting change. Employees harness AI as a catalyst for creativity, productivity, and thoughtful decision-making. By integrating AI tools into our daily workflows, collaboration is enhanced, outcomes are improved, and every team member has the proficiency to maximize their impact. It all starts with our hiring practices where we uncover AI expertise that complements our mission, and we continue to invest in training and development to nurture innovation throughout the employee journey.</div>\n<div>\u00a0</div>\n<div>Join us in redefining healthcare \u2014 so it doesn\u2019t just survive, it thrives.\u00a0To learn more about PointClickCare, check out <a href=\"https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fpointclickcare.com%2Flife-at-pointclickcare%2F&amp;data=05%7C02%7CSandeep.Dhillon%40pointclickcare.com%7Ce9353db140a24fd980f808ddb00013f1%7Cafd0249eca3d42058bf4ac2b6abd0fec%7C0%7C0%7C638860236586947941%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=dIKtrMG7L0sb%2FfLrFRvhcZAmfqfNXTXDTvMsoJkwGvM%3D&amp;reserved=0\">Life at PointClickCare</a>\u00a0and connect with us on <a href=\"https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.glassdoor.ca%2FOverview%2FWorking-at-PointClickCare-EI_IE452666.11%2C25.htm&amp;data=05%7C02%7CSandeep.Dhillon%40pointclickcare.com%7Ce9353db140a24fd980f808ddb00013f1%7Cafd0249eca3d42058bf4ac2b6abd0fec%7C0%7C0%7C638860236586978442%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=KVgSiL%2ByFmnpxTc5PmuErMwRNwDmTGqUzJIUSIm5fY0%3D&amp;reserved=0\">Glassdoor </a>and <a href=\"https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fpointclickcare%2F&amp;data=05%7C02%7CSandeep.Dhillon%40pointclickcare.com%7Ce9353db140a24fd980f808ddb00013f1%7Cafd0249eca3d42058bf4ac2b6abd0fec%7C0%7C0%7C638860236586994867%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=AFNWMltUX65iQ5E5LFYOrA9bKP10SzKQ7jwcti57q2E%3D&amp;reserved=0\">LinkedIn</a>.</div>\n<div>\u00a0</div>\n<div>\u00a0</div>\n<div><strong>**Travel to Office expectations**</strong></div>\n<div><strong>For Remote Roles</strong>: If<span style=\"font-size: 11pt;\"> this role is remote, there will be in-office events that will require travel to and from the Mississauga and/or Salt Lake City office. These will include, but not limited to, onboarding, team events, semi-annual and annual team meetings.</span></div>\n<div>\u00a0</div>\n<div><strong>For Hybrid Roles</strong>: If<span style=\"font-size: 11pt;\"> this role is Hybrid, there will be an expectation to reside within commutable distance to the office/location specified in the job listing. This will include, but not limited to, weekly/bi-weekly/monthly events in the office with your specific team. This is a requirement for this role.</span></div><div><br/></div><div><strong style=\"font-size: 12pt;\">Position Summary</strong></div>\n<div><span style=\"font-size: 12pt;\">As part of the Professional Services, Solution Services team, the </span><strong style=\"font-size: 12pt;\">Software Implementation Consultant, </strong><span style=\"font-size: 12pt;\">will act as the principal liaison with the customer to implement leading practices to optimize workflows and drive business outcomes within the Long-Term and Post-Acute Care (LTPAC) settings. The Consultant will be diligent, customer focused, agile, transparent and a strong communicator. This individual will build relationships with our customers to become the trusted advisor, guiding them on recommended business practices and use of the solution, that will drive value and impact for their business. The successful candidate will lead an in-depth analysis of the customers\u2019 desired business process, operations and practices and lead the configuration and setup. Working as part of a high performance, cross collaborative team you will be an integral driver of customer value and solution adoption. \u00a0The applicant should expect up to 30%\u00a0travel to customer sites and regional meetings. </span></div>\n<div><span style=\"font-size: 12pt;\">\u00a0</span></div>\n<div><span style=\"font-size: 12pt;\">The Software Implementation Consultant will report to the Manager, Professional Services.</span></div></div>\n<div class=\"section page-centered\"><div><h3>Key Responsibilities</h3><div class=\"posting-requirements plain-list\" data-qa=\"posting-requirements\"><div><ul>\n<li>Principal implementation liaison on the project team documenting customer requirements, translating technical requirements into configuration setup, business processes and goals</li>\n<li>Lead a detailed business discovery developing recommendations to execute a delivery approach that will drive outcomes and deliver value</li>\n<li>Translate technical requirements and execute system configuration setup</li>\n<li>Ensure data quality, integrity, and security requirements for all customer databases</li>\n<li>Assess and validate the implementation plan and manage communication among project stakeholders</li>\n<li>Troubleshoot and resolve configuration issues with great attention to detail</li>\n<li>Update and maintain training databases to incorporate new product releases, enhancements, and leading practices</li>\n<li>Identify and suggest configuration improvements to drive efficiency and enhanced customer outcomes</li>\n<li>Establish and maintain stakeholder relationships by utilizing excellent communication and collaboration skills</li>\n<li>In collaboration with the project team, proactively anticipate, identify, and communicate issues, risks, escalations, timelines and delays to ensure an exceptional customer experience and successful implementation</li>\n<li>Lead, influence, advise and support customer change management strategies, including the plans for user readiness and acceptance.</li>\n<li>Test, pilot, and document new professional services offerings</li>\n<li>Develop and maintain expertise and knowledge in multiple product offerings, including the knowledge of the end-to-end solution and product value outcomes</li>\n<li>When needed, travel to customer on-site locations to lead and direct meetings and presentations\u00a0</li>\n</ul></div></div></div></div>\n<div class=\"section page-centered\"><div><h3>Required Experience</h3><div class=\"posting-requirements plain-list\" data-qa=\"posting-requirements\"><div><ul>\n<li>Post-secondary education in business or technology related field (preferred)</li>\n<li>Excellent communication, organizational and collaboration skills</li>\n<li>Previous experience configuring or implementing a software solution, database testing and end-user support, preferred</li>\n<li>Strong analytical and problem-solving skills</li>\n<li>Demonstrated attention to detail and quality validation process adherence</li>\n<li>Consulting experience within a software organization performing workflow analysis and documenting and delivering recommendations to drive operational excellence</li>\n<li>Experience working on a multiple project teams simultaneously balancing milestones and objectives efficiently and on time</li>\n<li>Proven ability to take accountability for a project, demonstrating initiative, and delivering on</li>\n<li>Self-starter, able to work independently, prioritize to deliver on time and adapt priorities and a flexible approach to sharing client insights</li>\n<li>Must be results oriented, and demonstrate a can-do attitude with adaptability, problem-solving and critical thinking skills</li>\n<li>2-4+ years in a software implementation role</li>\n<li>Healthcare market experience, preferred</li>\n</ul></div></div></div></div>\n<div class=\"section page-centered\" data-qa=\"salary-range\"><div>$73,700 - $92,100 a year</div><small><div><em>At PointClickCare, base salary is one of the many components that make up our total rewards package. <strong>The US base salary range for this position is $73,700 - $92,100 + bonus + benefits.</strong> Our salary ranges are determined by job and level. The range displayed on each job posting reflects the target for new hire salaries for the position across all US locations. Within the range, individual compensation is determined by job-related skills and knowledge, relevant experience including professional and lived experience, and/or work location. Your recruiter can share more information about our total rewards package during the hiring process.</em></div></small></div>\n<div class=\"section page-centered\" data-qa=\"closing-description\"><div><em>At PointClickCare, base salary is one of the many components that make up our total rewards package. <strong>The US base salary range for this position is $73,700 - $92,100 + bonus + benefits.</strong> Our salary ranges are determined by job and level. The range displayed on each job posting reflects the target for new hire salaries for the position across all US locations. Within the range, individual compensation is determined by job-related skills and knowledge, relevant experience including professional and lived experience, and/or work location. Your recruiter can share more information about our total rewards package during the hiring process.</em></div><div><br/></div><div><strong style=\"font-size: 18px;\">PointClickCare Benefits &amp; Perks:</strong></div>\n<div>\u00a0</div>\n<div><span style=\"font-size: 11pt;\">Benefits starting from Day 1!</span></div>\n<div><span style=\"font-size: 11pt;\">Retirement Plan Matching </span></div>\n<div><span style=\"font-size: 11pt;\">Flexible Paid Time Off</span></div>\n<div><span style=\"font-size: 11pt;\">Wellness Support Programs and Resources</span></div>\n<div><span style=\"font-size: 11pt;\">Parental &amp; Caregiver Leaves</span></div>\n<div><span style=\"font-size: 11pt;\">Fertility &amp; Adoption Support</span></div>\n<div><span style=\"font-size: 11pt;\">Continuous Development Support Program</span></div>\n<div><span style=\"font-size: 11pt;\">Employee Assistance Program </span></div>\n<div><span style=\"font-size: 11pt;\">Allyship and Inclusion Communities</span></div>\n<div><span style=\"font-size: 11pt;\">Employee Recognition \u2026 and more!</span></div>\n<div>\u00a0</div>\n<div>It is the policy of PointClickCare to ensure equal employment opportunity without discrimination or harassment on the basis of race, religion, national origin, status, age, sex, sexual orientation, gender identity or expression, marital or domestic/civil partnership status, disability, veteran status, genetic information, or any other basis protected by law. PointClickCare welcomes and encourages applications from people with disabilities. Accommodations are available upon request for candidates taking part in all aspects of the selection process. Please contact <a class=\"__cf_email__\" data-cfemail=\"ee9c8b8d9c9b879a838b809aae9e8187809a8d82878d858d8f9c8bc08d8183\" href=\"/cdn-cgi/l/email-protection\">[email\u00a0protected]</a> should you require any accommodations. As part of our commitment to a streamlined and equitable hiring experience, PointClickCare uses AI tools to assist with candidate screening and assessment.</div>\n<div>\u00a0</div>\n<div>When you apply for a position, your information is processed and stored with Lever, in accordance with <a class=\"postings-link\" href=\"https://www.lever.co/privacy-policy\">Lever\u2019s Privacy Policy</a>. We use this information to evaluate your candidacy for the posted position. We also store this information, and may use it in relation to future positions to which you apply, or which we believe may be relevant to you given your background. When we have no ongoing legitimate business need to process your information, we will either delete or anonymize it.\u00a0 If you have any questions about how PointClickCare uses or processes your information, or if you would like to ask to access, correct, or delete your information, please contact PointClickCare\u2019s human resources team: <a class=\"postings-link\" href=\"/cdn-cgi/l/email-protection#2d5f484e5f584459404843596d5d424443594e41444e464e4c5f48034e4240\"><span class=\"__cf_email__\" data-cfemail=\"a5d7c0c6d7d0ccd1c8c0cbd1e5d5cacccbd1c6c9ccc6cec6c4d7c08bc6cac8\">[email\u00a0protected]</span></a>\u00a0</div>\n<div>\u00a0</div>\n<div>PointClickCare is committed to Information Security. By applying to this position, if hired, you commit to following our information security policies and procedures and making every effort to secure confidential and/or sensitive information.</div></div>\n<div class=\"section page-centered\" data-qa=\"ai-disclaimer\"><div class=\"text-small italic text-gray-700\">We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us. ------\n\n\nRecruitment Fraud Notice:\n\nPointClickCare is committed to providing a safe and secure recruitment experience for all candidates.\n\nWe are aware of fraudulent recruitment activities in which individuals may falsely claim to represent PointClickCare, advertise fake job opportunities, or request personal or financial information.\n\nPlease be aware that:\n\nAll PointClickCare employment opportunities are posted on our official careers website.\nPointClickCare will never ask candidates to pay fees, purchase equipment, transfer money, or provide banking information during the recruiting process.\nOur recruiters communicate through official PointClickCare email addresses.\nEmployment offers are only made following a formal interview and selection process.\nAs part of our commitment to hiring security, candidates may be asked to verify their identity during the interview and onboarding process.\nProtect your information. If something feels suspicious, verify it before proceeding.</div></div>",
+      "description_html": "<div class=\"section page-centered\" data-qa=\"job-description\"><div>\u00a0</div>\n<div>At PointClickCare our mission is simple: to help providers deliver exceptional care. And that starts with our people. As a leading health tech company that\u2019s founder-led and privately held, we empower our employees to push boundaries, innovate, and shape the future of healthcare.</div>\n<div>\u00a0</div>\n<div>With the largest long-term and post-acute care dataset and a Marketplace of 400+ integrated partners, our platform serves over 30,000 provider organizations, making a real difference in millions of lives. We also reinvest a significant percentage of our revenue back into research and development, ensuring our employees have the resources to innovate and make a lasting impact.\u00a0Recognized by Forbes as a top private cloud company and honored as one of Canada\u2019s Most Admired Corporate Cultures, we offer flexibility, growth opportunities, and meaningful work.\u00a0</div>\n<div>\u00a0</div>\n<div>At PointClickCare, we empower our people to be the architects of a smarter healthcare future; one that is human-first and accelerated by AI to create meaningful and lasting change. Employees harness AI as a catalyst for creativity, productivity, and thoughtful decision-making. By integrating AI tools into our daily workflows, collaboration is enhanced, outcomes are improved, and every team member has the proficiency to maximize their impact. It all starts with our hiring practices where we uncover AI expertise that complements our mission, and we continue to invest in training and development to nurture innovation throughout the employee journey.</div>\n<div>\u00a0</div>\n<div>Join us in redefining healthcare \u2014 so it doesn\u2019t just survive, it thrives.\u00a0To learn more about PointClickCare, check out <a href=\"https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fpointclickcare.com%2Flife-at-pointclickcare%2F&amp;data=05%7C02%7CSandeep.Dhillon%40pointclickcare.com%7Ce9353db140a24fd980f808ddb00013f1%7Cafd0249eca3d42058bf4ac2b6abd0fec%7C0%7C0%7C638860236586947941%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=dIKtrMG7L0sb%2FfLrFRvhcZAmfqfNXTXDTvMsoJkwGvM%3D&amp;reserved=0\">Life at PointClickCare</a>\u00a0and connect with us on <a href=\"https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.glassdoor.ca%2FOverview%2FWorking-at-PointClickCare-EI_IE452666.11%2C25.htm&amp;data=05%7C02%7CSandeep.Dhillon%40pointclickcare.com%7Ce9353db140a24fd980f808ddb00013f1%7Cafd0249eca3d42058bf4ac2b6abd0fec%7C0%7C0%7C638860236586978442%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=KVgSiL%2ByFmnpxTc5PmuErMwRNwDmTGqUzJIUSIm5fY0%3D&amp;reserved=0\">Glassdoor </a>and <a href=\"https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fpointclickcare%2F&amp;data=05%7C02%7CSandeep.Dhillon%40pointclickcare.com%7Ce9353db140a24fd980f808ddb00013f1%7Cafd0249eca3d42058bf4ac2b6abd0fec%7C0%7C0%7C638860236586994867%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=AFNWMltUX65iQ5E5LFYOrA9bKP10SzKQ7jwcti57q2E%3D&amp;reserved=0\">LinkedIn</a>.</div>\n<div>\u00a0</div>\n<div>\u00a0</div>\n<div><strong>**Travel to Office expectations**</strong></div>\n<div><strong>For Remote Roles</strong>: If<span style=\"font-size: 11pt;\"> this role is remote, there will be in-office events that will require travel to and from the Mississauga and/or Salt Lake City office. These will include, but not limited to, onboarding, team events, semi-annual and annual team meetings.</span></div>\n<div>\u00a0</div>\n<div><strong>For Hybrid Roles</strong>: If<span style=\"font-size: 11pt;\"> this role is Hybrid, there will be an expectation to reside within commutable distance to the office/location specified in the job listing. This will include, but not limited to, weekly/bi-weekly/monthly events in the office with your specific team. This is a requirement for this role.</span></div><div><br/></div><div><strong style=\"font-size: 12pt;\">Position Summary</strong></div>\n<div><span style=\"font-size: 12pt;\">As part of the Professional Services, Solution Services team, the </span><strong style=\"font-size: 12pt;\">Software Implementation Consultant, </strong><span style=\"font-size: 12pt;\">will act as the principal liaison with the customer to implement leading practices to optimize workflows and drive business outcomes within the Long-Term and Post-Acute Care (LTPAC) settings. The Consultant will be diligent, customer focused, agile, transparent and a strong communicator. This individual will build relationships with our customers to become the trusted advisor, guiding them on recommended business practices and use of the solution, that will drive value and impact for their business. The successful candidate will lead an in-depth analysis of the customers\u2019 desired business process, operations and practices and lead the configuration and setup. Working as part of a high performance, cross collaborative team you will be an integral driver of customer value and solution adoption. \u00a0The applicant should expect up to 30%\u00a0travel to customer sites and regional meetings. </span></div>\n<div><span style=\"font-size: 12pt;\">\u00a0</span></div>\n<div><span style=\"font-size: 12pt;\">The Software Implementation Consultant will report to the Manager, Professional Services.</span></div></div>\n<div class=\"section page-centered\"><div><h3>Key Responsibilities</h3><div class=\"posting-requirements plain-list\" data-qa=\"posting-requirements\"><div><ul>\n<li>Principal implementation liaison on the project team documenting customer requirements, translating technical requirements into configuration setup, business processes and goals</li>\n<li>Lead a detailed business discovery developing recommendations to execute a delivery approach that will drive outcomes and deliver value</li>\n<li>Translate technical requirements and execute system configuration setup</li>\n<li>Ensure data quality, integrity, and security requirements for all customer databases</li>\n<li>Assess and validate the implementation plan and manage communication among project stakeholders</li>\n<li>Troubleshoot and resolve configuration issues with great attention to detail</li>\n<li>Update and maintain training databases to incorporate new product releases, enhancements, and leading practices</li>\n<li>Identify and suggest configuration improvements to drive efficiency and enhanced customer outcomes</li>\n<li>Establish and maintain stakeholder relationships by utilizing excellent communication and collaboration skills</li>\n<li>In collaboration with the project team, proactively anticipate, identify, and communicate issues, risks, escalations, timelines and delays to ensure an exceptional customer experience and successful implementation</li>\n<li>Lead, influence, advise and support customer change management strategies, including the plans for user readiness and acceptance.</li>\n<li>Test, pilot, and document new professional services offerings</li>\n<li>Develop and maintain expertise and knowledge in multiple product offerings, including the knowledge of the end-to-end solution and product value outcomes</li>\n<li>When needed, travel to customer on-site locations to lead and direct meetings and presentations\u00a0</li>\n</ul></div></div></div></div>\n<div class=\"section page-centered\"><div><h3>Required Experience</h3><div class=\"posting-requirements plain-list\" data-qa=\"posting-requirements\"><div><ul>\n<li>Post-secondary education in business or technology related field (preferred)</li>\n<li>Excellent communication, organizational and collaboration skills</li>\n<li>Previous experience configuring or implementing a software solution, database testing and end-user support, preferred</li>\n<li>Strong analytical and problem-solving skills</li>\n<li>Demonstrated attention to detail and quality validation process adherence</li>\n<li>Consulting experience within a software organization performing workflow analysis and documenting and delivering recommendations to drive operational excellence</li>\n<li>Experience working on a multiple project teams simultaneously balancing milestones and objectives efficiently and on time</li>\n<li>Proven ability to take accountability for a project, demonstrating initiative, and delivering on</li>\n<li>Self-starter, able to work independently, prioritize to deliver on time and adapt priorities and a flexible approach to sharing client insights</li>\n<li>Must be results oriented, and demonstrate a can-do attitude with adaptability, problem-solving and critical thinking skills</li>\n<li>2-4+ years in a software implementation role</li>\n<li>Healthcare market experience, preferred</li>\n</ul></div></div></div></div>\n<div class=\"section page-centered\" data-qa=\"salary-range\"><div>$73,700 - $92,100 a year</div><small><div><em>At PointClickCare, base salary is one of the many components that make up our total rewards package. <strong>The US base salary range for this position is $73,700 - $92,100 + bonus + benefits.</strong> Our salary ranges are determined by job and level. The range displayed on each job posting reflects the target for new hire salaries for the position across all US locations. Within the range, individual compensation is determined by job-related skills and knowledge, relevant experience including professional and lived experience, and/or work location. Your recruiter can share more information about our total rewards package during the hiring process.</em></div></small></div>\n<div class=\"section page-centered\" data-qa=\"closing-description\"><div><em>At PointClickCare, base salary is one of the many components that make up our total rewards package. <strong>The US base salary range for this position is $73,700 - $92,100 + bonus + benefits.</strong> Our salary ranges are determined by job and level. The range displayed on each job posting reflects the target for new hire salaries for the position across all US locations. Within the range, individual compensation is determined by job-related skills and knowledge, relevant experience including professional and lived experience, and/or work location. Your recruiter can share more information about our total rewards package during the hiring process.</em></div><div><br/></div><div><strong style=\"font-size: 18px;\">PointClickCare Benefits &amp; Perks:</strong></div>\n<div>\u00a0</div>\n<div><span style=\"font-size: 11pt;\">Benefits starting from Day 1!</span></div>\n<div><span style=\"font-size: 11pt;\">Retirement Plan Matching </span></div>\n<div><span style=\"font-size: 11pt;\">Flexible Paid Time Off</span></div>\n<div><span style=\"font-size: 11pt;\">Wellness Support Programs and Resources</span></div>\n<div><span style=\"font-size: 11pt;\">Parental &amp; Caregiver Leaves</span></div>\n<div><span style=\"font-size: 11pt;\">Fertility &amp; Adoption Support</span></div>\n<div><span style=\"font-size: 11pt;\">Continuous Development Support Program</span></div>\n<div><span style=\"font-size: 11pt;\">Employee Assistance Program </span></div>\n<div><span style=\"font-size: 11pt;\">Allyship and Inclusion Communities</span></div>\n<div><span style=\"font-size: 11pt;\">Employee Recognition \u2026 and more!</span></div>\n<div>\u00a0</div>\n<div>It is the policy of PointClickCare to ensure equal employment opportunity without discrimination or harassment on the basis of race, religion, national origin, status, age, sex, sexual orientation, gender identity or expression, marital or domestic/civil partnership status, disability, veteran status, genetic information, or any other basis protected by law. PointClickCare welcomes and encourages applications from people with disabilities. Accommodations are available upon request for candidates taking part in all aspects of the selection process. Please contact <a class=\"__cf_email__\" data-cfemail=\"0a786f69787f637e676f647e4a7a6563647e6966636961696b786f24696567\" href=\"/cdn-cgi/l/email-protection\">[email\u00a0protected]</a> should you require any accommodations. As part of our commitment to a streamlined and equitable hiring experience, PointClickCare uses AI tools to assist with candidate screening and assessment.</div>\n<div>\u00a0</div>\n<div>When you apply for a position, your information is processed and stored with Lever, in accordance with <a class=\"postings-link\" href=\"https://www.lever.co/privacy-policy\">Lever\u2019s Privacy Policy</a>. We use this information to evaluate your candidacy for the posted position. We also store this information, and may use it in relation to future positions to which you apply, or which we believe may be relevant to you given your background. When we have no ongoing legitimate business need to process your information, we will either delete or anonymize it.\u00a0 If you have any questions about how PointClickCare uses or processes your information, or if you would like to ask to access, correct, or delete your information, please contact PointClickCare\u2019s human resources team: <a class=\"postings-link\" href=\"/cdn-cgi/l/email-protection#e1938482939488958c848f95a1918e888f95828d88828a82809384cf828e8c\"><span class=\"__cf_email__\" data-cfemail=\"83f1e6e0f1f6eaf7eee6edf7c3f3eceaedf7e0efeae0e8e0e2f1e6ade0ecee\">[email\u00a0protected]</span></a>\u00a0</div>\n<div>\u00a0</div>\n<div>PointClickCare is committed to Information Security. By applying to this position, if hired, you commit to following our information security policies and procedures and making every effort to secure confidential and/or sensitive information.</div></div>\n<div class=\"section page-centered\" data-qa=\"ai-disclaimer\"><div class=\"text-small italic text-gray-700\">We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us. ------\n\n\nRecruitment Fraud Notice:\n\nPointClickCare is committed to providing a safe and secure recruitment experience for all candidates.\n\nWe are aware of fraudulent recruitment activities in which individuals may falsely claim to represent PointClickCare, advertise fake job opportunities, or request personal or financial information.\n\nPlease be aware that:\n\nAll PointClickCare employment opportunities are posted on our official careers website.\nPointClickCare will never ask candidates to pay fees, purchase equipment, transfer money, or provide banking information during the recruiting process.\nOur recruiters communicate through official PointClickCare email addresses.\nEmployment offers are only made following a formal interview and selection process.\nAs part of our commitment to hiring security, candidates may be asked to verify their identity during the interview and onboarding process.\nProtect your information. If something feels suspicious, verify it before proceeding.</div></div>",
       "salary": {
         "min": 73700.0,
         "max": 92100.0,
@@ -548,7 +548,7 @@
       },
       "logo_url": "logos/pointclickcare.png",
       "posted_at": "2026-12-03T20:21:42Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -566,7 +566,7 @@
       "is_recruiter": true,
       "ats": "Greenhouse",
       "skill_level": "mid",
-      "scraped_at": "2026-12-13T23:04:09.915775Z",
+      "scraped_at": "2026-12-20T13:42:06.117380Z",
       "source": "automated",
       "slug": "axiomtalentplatform-commercial-attorney-pharmacy-benefit-management-755140",
       "first_seen": "2026-12-05T15:28:25Z",
@@ -579,7 +579,7 @@
         "display": "$104,500 - $325,000/yr"
       },
       "posted_at": "2026-12-02T16:09:50-05:00",
-      "last_seen": "2026-12-15T01:19:22Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -596,12 +596,12 @@
       "is_recruiter": false,
       "ats": "Join",
       "skill_level": "mid",
-      "scraped_at": "2026-12-19T13:34:26.802866Z",
+      "scraped_at": "2026-12-20T13:45:44.921703Z",
       "source": "automated",
       "workplaceType": "Remote",
       "slug": "aktivital-gmbh-freiberufliche-mitarbeitende-und-experten-m-w-d-im-betrieblichen-gesundheitsmanagement-f-r-die-dur-a5613b",
       "first_seen": "2026-12-02T01:59:04Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -618,12 +618,12 @@
       "is_recruiter": false,
       "ats": "Join",
       "skill_level": "mid",
-      "scraped_at": "2026-12-19T13:34:26.803175Z",
+      "scraped_at": "2026-12-20T13:45:44.921935Z",
       "source": "automated",
       "workplaceType": "Remote",
       "slug": "aktivital-gmbh-freiberufliche-mitarbeitende-und-experten-m-w-d-im-betrieblichen-gesundheitsmanagement-f-r-die-dur-5d82ef",
       "first_seen": "2026-12-02T01:59:04Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -667,11 +667,11 @@
       "is_recruiter": false,
       "ats": "Ashby",
       "skill_level": "senior",
-      "scraped_at": "2026-12-19T13:34:11.302444Z",
+      "scraped_at": "2026-12-20T13:49:33.287875Z",
       "source": "automated",
       "slug": "openloophealth-it-facilities-manager-pharmacy-corporate-sites-a60d18",
       "first_seen": "2026-11-26T16:43:45Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -731,34 +731,6 @@
       "expired": false
     },
     {
-      "company": "Princeton10",
-      "company_slug": "princeton10",
-      "title": "Senior Art Director (Pharmaceutical)",
-      "location": "Remote, EST United States",
-      "remote": true,
-      "coords": null,
-      "url": "https://jobs.lever.co/princeton10/fa0df87f-45a6-4c37-a60a-2a029f64d571",
-      "is_recruiter": false,
-      "ats": "Lever",
-      "skill_level": "senior",
-      "scraped_at": "2026-12-19T13:32:59.300812Z",
-      "source": "automated",
-      "slug": "princeton10-senior-art-director-pharmaceutical-29c90e",
-      "first_seen": "2026-11-21T14:30:12Z",
-      "description_html": "<div class=\"section page-centered\" data-qa=\"job-description\"><div>\n<p dir=\"ltr\">We\u2019re looking for a <strong>Senior Art Director </strong>to bring big ideas to life for our pharmaceutical clients. You\u2019ll concept and design integrated work across digital, print, social and video, partnering closely with copywriters to turn strategy and clinical insight into creative that\u2019s smart, beautiful and compliant. You\u2019re hands-on, confident presenting your thinking, and ready to own projects from first sketch to final file. You will report to an ACD, Art.</p>\n<p dir=\"ltr\">This role is open to fully remote candidates in the United States with a preference for the Eastern time zone.</p>\n</div></div>\n<div class=\"section page-centered\"><div><h3>What you'll do</h3><div class=\"posting-requirements plain-list\" data-qa=\"posting-requirements\"><div><div>\n<ul dir=\"ltr\">\n<li>Concept and art direct integrated campaigns and tactics across digital, print, social, video and omnichannel</li>\n<li>Partner with copywriters to develop ideas that balance storytelling with scientific accuracy and regulatory compliance</li>\n<li>Translate clinical data, customer insights and brand strategy into clear, compelling visual work</li>\n<li>Own your projects from concept through final production, keeping craft and consistency high</li>\n<li>Present your work and rationale to internal teams, and to clients when needed</li>\n<li>Interpret feedback from clients, MLR and creative leadership, and solve design challenges thoughtfully</li>\n<li>Manage multiple projects at once and hit tight regulatory deadlines</li>\n<li>Bring fresh ideas, techniques and tools to the team, and push the work beyond what\u2019s safe</li>\n</ul>\n</div></div></div></div></div>\n<div class=\"section page-centered\"><div><h3>What you bring</h3><div class=\"posting-requirements plain-list\" data-qa=\"posting-requirements\"><div><div>\n<ul dir=\"ltr\">\n<li>3\u20135 years of art direction or design experience at an advertising agency</li>\n<li>Experience with pharmaceutical or healthcare clients across HCP and/or DTC</li>\n<li>A strong portfolio showing\u00a0campaign thinking and concepts\u00a0as well as polished execution across mediums</li>\n<li>Working knowledge of pharmaceutical regulations and how MLR review shapes creative</li>\n<li>Fluency in Adobe Creative Suite. Motion, illustration or Figma skills are a plus</li>\n<li>Confident communication and presentation skills</li>\n<li>A collaborative, low-ego approach and a willingness to take feedback and run with it</li>\n<li>Bachelor\u2019s degree in graphic design, visual communications or a related field</li>\n</ul>\n<div>\n<p dir=\"ltr\"><strong>What this role is not</strong><br/>This isn\u2019t a production-only role. You\u2019ll be expected to concept and bring a point of view, not just execute someone else\u2019s layouts. It\u2019s also not a people-management role. You\u2019ll be a hands-on creative who partners with copy and grows under the guidance of your ACD and Art Supervisors.</p>\n<p dir=\"ltr\">\u00a0</p>\n</div>\n</div></div></div></div></div>\n<div class=\"section page-centered\"><div><h3>What you\u2019ll get:</h3><div class=\"posting-requirements plain-list\" data-qa=\"posting-requirements\"><div><ul>\n<li>Remote, for real: P10 has been fully remote for 15 years, by design. No office mandates, no return-to-office surprises</li>\n<li>Time to recharge:\u00a015 days of paid vacation (plus one more day for every year with us), unlimited flex and sick time, and a company holiday calendar</li>\n<li>Health coverage:\u00a0medical, dental and vision through Cigna, with P10 covering 80% of employee medical premiums and 100% of employee dental and vision</li>\n<li>Peace of mind:\u00a0life insurance, plus short- and long-term disability coverage for everyone</li>\n<li>Planning ahead:\u00a0a retirement savings plan with a company match of up to 2% (Betterment in the US, Wealthsimple in Canada)</li>\n<li>Set up for success:\u00a0a laptop shipped to you before day one, plus a home office stipend to make your space your own</li>\n<li>Real connection:\u00a0an annual all-company offsite, plus a Slack culture full of shout-outs, side channels and people who actually know each other</li>\n<li>A flat, hands-on team:\u00a0small teams, fewer approval layers and leaders who are in the work with you</li>\n</ul>\n<p dir=\"ltr\">\u00a0</p></div></div></div></div>\n<div class=\"section page-centered\" data-qa=\"salary-range\"><div>$68,000 - $91,000 a year</div></div>\n<div class=\"section page-centered\" data-qa=\"closing-description\"><div>\n<p><strong>The environment</strong></p>\n<p>P10 is remote-first, always has been. This role is open to candidates in the United States, with a preference for Eastern time zone. You'll be working inside a structure flat enough that your creative vision actually shapes client work.</p>\n<p>Interested in working with us? Apply online today. For this role, a copy of your work portfolio will also be required for later interview stages.</p>\n<p><strong>Not an agency*</strong></p>\n<p>The layer-laden teams. The prehistoric processes. The impersonal, ego-driven dog-and-pony shows. Take what you think you know about agencies and burn it. P10 was born of the idea that if something isn't working\u2014or could work better\u2014change it. And that's exactly what we did. We know that what we're not makes us who we are. And we're not just another agency. We are people driven by a palpable passion and purpose, felt by our clients from the very first conversation.</p>\n<p>P10 brings together a team of diverse, remote-only seasoned professionals to deliver exceptional value for our clients. Dare to do something different - join us.</p>\n<br/><br/></div></div>\n<div class=\"section page-centered\" data-qa=\"ai-disclaimer\"><div class=\"text-small italic text-gray-700\">We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.</div></div>",
-      "salary": {
-        "min": 68000.0,
-        "max": 91000.0,
-        "currency": "USD",
-        "period": "yearly",
-        "display": "$68,000 - $91,000/yr"
-      },
-      "logo_url": "logos/princeton10.png",
-      "posted_at": "2026-11-19T19:59:02Z",
-      "last_seen": "2026-12-20T11:55:48Z",
-      "expired": false
-    },
-    {
       "company": "Visante Consulting Llc",
       "company_slug": "9425e173-2789-4c2b-9fc5-d80048ab1e31",
       "title": "Medication Access Specialist, Specialty/Pharmacy Benefit",
@@ -773,11 +745,11 @@
       "is_recruiter": true,
       "ats": "Paylocity",
       "skill_level": "mid",
-      "scraped_at": "2026-12-19T14:14:34.080286Z",
+      "scraped_at": "2026-12-20T13:50:11.031468Z",
       "source": "automated",
       "slug": "visante-consulting-llc-medication-access-specialist-specialty-pharmacy-benefit-7510c2",
       "first_seen": "2026-11-18T15:29:25Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -794,12 +766,12 @@
       "is_recruiter": false,
       "ats": "Join",
       "skill_level": "senior",
-      "scraped_at": "2026-12-19T13:35:56.483211Z",
+      "scraped_at": "2026-12-20T13:47:14.925267Z",
       "source": "automated",
       "workplaceType": "Remote",
       "slug": "gfic-see-business-development-manager-supplements-for-food-cosmetic-and-pharmaceuticals-m-f-d-bb3296",
       "first_seen": "2026-11-14T13:21:37Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -817,11 +789,11 @@
       "is_recruiter": false,
       "ats": "Paylocity",
       "skill_level": "senior",
-      "scraped_at": "2026-12-19T13:38:48.267282Z",
+      "scraped_at": "2026-12-20T14:28:11.905177Z",
       "source": "automated",
       "slug": "solaris-health-holdings-pharmacy-operations-manager-e5f86f",
       "first_seen": "2026-11-14T13:21:37Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -849,11 +821,11 @@
       "is_recruiter": false,
       "ats": "Ashby",
       "skill_level": "senior",
-      "scraped_at": "2026-12-19T13:55:28.399289Z",
+      "scraped_at": "2026-12-20T13:49:15.283806Z",
       "source": "automated",
       "slug": "hims-and-hers-counsel-regulatory-pharmacy-614981",
       "first_seen": "2026-10-31T12:07:23Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -865,11 +837,11 @@
       "is_recruiter": false,
       "ats": "Ashby",
       "skill_level": "senior",
-      "scraped_at": "2026-12-18T14:35:22.319711Z",
+      "scraped_at": "2026-12-20T13:54:53.449687Z",
       "source": "automated",
       "slug": "leap-lead-clinical-pharmacist-oncology-programs-3a2d0d",
       "first_seen": "2026-10-10T12:20:03Z",
-      "last_seen": "2026-12-19T11:49:26Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -881,11 +853,11 @@
       "is_recruiter": false,
       "ats": "Ashby",
       "skill_level": "mid",
-      "scraped_at": "2026-12-19T13:34:11.303053Z",
+      "scraped_at": "2026-12-20T13:49:33.288320Z",
       "source": "automated",
       "slug": "openloophealth-vendor-relation-specialist-pharmacy-network-f4b437",
       "first_seen": "2026-09-23T11:20:59Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -897,11 +869,11 @@
       "is_recruiter": false,
       "ats": "Ashby",
       "skill_level": "mid",
-      "scraped_at": "2026-12-19T13:33:46.215304Z",
+      "scraped_at": "2026-12-20T13:47:14.232986Z",
       "source": "automated",
       "slug": "foundationhealthcareers-pharmacy-operations-specialist-pharmd-826eda",
       "first_seen": "2026-08-23T06:52:55Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -919,11 +891,11 @@
       "is_recruiter": false,
       "ats": "Paylocity",
       "skill_level": "entry",
-      "scraped_at": "2026-12-19T14:11:14.851477Z",
+      "scraped_at": "2026-12-20T14:08:56.860435Z",
       "source": "automated",
       "slug": "career-opportunities-utilization-management-clinical-pharmacist-1-bf785f",
       "first_seen": "2026-07-31T09:12:16Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -935,11 +907,11 @@
       "is_recruiter": false,
       "ats": "Ashby",
       "skill_level": "mid",
-      "scraped_at": "2026-12-19T13:38:27.304179Z",
+      "scraped_at": "2026-12-20T14:01:59.696798Z",
       "source": "automated",
       "slug": "leland-pharmaceutical-careers-coach-4bb7d8",
       "first_seen": "2026-07-19T08:29:10Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -951,11 +923,11 @@
       "is_recruiter": false,
       "ats": "Ashby",
       "skill_level": "mid",
-      "scraped_at": "2026-12-19T13:38:27.304190Z",
+      "scraped_at": "2026-12-20T14:01:59.696806Z",
       "source": "automated",
       "slug": "leland-pharmacist-coach-07ec82",
       "first_seen": "2026-07-19T08:29:10Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -967,11 +939,11 @@
       "is_recruiter": false,
       "ats": "Ashby",
       "skill_level": "mid",
-      "scraped_at": "2026-12-19T13:38:27.304205Z",
+      "scraped_at": "2026-12-20T14:01:59.696819Z",
       "source": "automated",
       "slug": "leland-pharmacy-school-admissions-coach-c463ef",
       "first_seen": "2026-07-19T08:29:10Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -983,11 +955,11 @@
       "is_recruiter": false,
       "ats": "Ashby",
       "skill_level": "mid",
-      "scraped_at": "2026-12-19T13:41:50.094723Z",
+      "scraped_at": "2026-12-20T13:44:49.557860Z",
       "source": "automated",
       "slug": "phil-registered-pharmacy-technician-b74416",
       "first_seen": "2026-03-25T07:14:07Z",
-      "last_seen": "2026-12-20T11:55:48Z",
+      "last_seen": "2026-12-21T14:52:27Z",
       "expired": false
     },
     {
@@ -1475,34 +1447,6 @@
       "expired": true
     },
     {
-      "company": "Mvphealthcare",
-      "company_slug": "mvphealthcare|wd5|mvphealthcare",
-      "title": "Pharmacy Technician",
-      "location": "US NY Remote",
-      "remote": true,
-      "coords": null,
-      "url": "https://mvphealthcare.wd5.myworkdayjobs.com/mvphealthcare/job/US-NY-Remote/Associate--Pharmacy-Specialist_JR100303",
-      "updated_at": "2026-11-20",
-      "is_recruiter": false,
-      "ats": "Workday",
-      "skill_level": "mid",
-      "scraped_at": "2026-11-25T18:10:58.084270Z",
-      "source": "automated",
-      "slug": "mvphealthcare-pharmacy-technician-71e8ad",
-      "first_seen": "2026-11-22T14:26:11Z",
-      "description_html": "<h1><span style=\"color:#a33600\"><b>Join Us in Shaping the Future of Health Care</b></span></h1><p></p><p><span style=\"color:#000000\">At MVP Health Care, we\u2019re on a mission to create a healthier future for everyone. That means embracing innovation, championing equity, and continuously improving how we serve our communities. Our team is powered by people who are curious, humble, and committed to making a difference\u2014every interaction, every day. We\u2019ve been putting people first for over 40 years, offering high-quality health plans across New York and Vermont and partnering with forward-thinking organizations to deliver more personalized, equitable, and accessible care. As a not-for-profit, we invest in what matters most: our customers, our communities, and our team.</span></p><p></p><h1><span style=\"color:#a33600\"><b>What\u2019s in it for you:</b></span></h1><p></p><ul><li><p>Growth opportunities to uplevel your career</p></li><li><p>A people-centric culture embracing and celebrating diverse perspectives, backgrounds, and experiences within our team</p></li><li><p>Competitive compensation and comprehensive benefits focused on well-being</p></li><li><p>An opportunity to shape the future of health care by joining a team recognized as a <b>Best Place to Work For in the NY Capital District</b>, one of <b>the Best Companies to Work For in New York</b>, and an <b>Inclusive Workplace</b>.</p></li></ul><p></p><p>You\u2019ll contribute to our humble pursuit of excellence by bringing curiosity to spark innovation, humility to collaborate as a team, and a deep commitment to being the difference for our customers. Your role will reflect our shared goal of enhancing health care delivery and building healthier, more vibrant communities.</p><p></p><p><b>MVP Health Care</b>\u00b7 Pharmacy Department \u00b7 [Remote \u2013 NY] \u00b7 Full-time</p><p>\u00a0</p><p><b>About the Opportunity</b></p><p>Join MVP\u2019s Pharmacy team and help our members get timely access to the medications they need. As a Prior Authorization Pharmacy Technician, you will process coverage requests from providers, apply clinical criteria, and work closely with our pharmacists and physicians to make sure decisions are accurate, compliant, and on time.</p><p>\u00a0</p><p><b>What You\u2019ll Do\u00a0</b></p><ul><li>Receive and review prior authorization requests submitted by fax, ePA, and phone; confirm member eligibility and that each request is complete</li><li>Apply approved clinical criteria to approve qualifying requests and route the rest to a pharmacist for review</li><li>Contact prescribers and pharmacies to gather missing information</li><li>Document every case accurately in our UM system and meet regulatory turnaround times</li><li>Answer provider and member questions about formulary status, coverage, and claim rejections</li><li>Support appeals, quality audits, and process-improvement work as needed</li><li>Other duties as assigned by leadership</li></ul><p>\u00a0</p><p><b>Skills and Experience</b></p><ul><li><b>Education, Licensures, &amp; Certifications</b><ul><li>Active national pharmacy technician certification (PTCB or NHA)</li><li>High school diploma or equivalent</li></ul></li></ul><p>\u00b7\u00a0</p><ul><li><b>Years of Experience (Required &amp; Preferred)</b><ul><li>3+ years of pharmacy technician experience; managed care, PBM, or prior authorization experience preferred</li></ul></li><li><b>Required Job Skills</b><ul><li>Working knowledge of drug names, dosing, and common prescription terms</li><li>Strong attention to detail and comfort working against deadlines</li><li>Clear, professional communication by phone and in writing</li><li>Proficiency with Microsoft Office and ease in learning new systems</li></ul></li><li><b>Working Conditions</b><ul><li>This position will require weekend work on a regular or rotating basis and holiday work as assigned</li><li>MVP operating hours are 8:00am \u2013\u00a07:00 pm Monday through Friday. 8:00am \u2013 5:00pm on Saturday and 8:30am- 12:30pm on Sunday.\u00a0 Assigned shift is dependent on business need-overtime and weekend hours may be assigned as needed\u00a0</li><li>Ability to sit at workstation for long periods of time and focus in front of a computer\u00a0</li><li>Ability to multi-task using multiple computer systems and prioritize work</li><li>Excellent customer service skills and ability to deal with stressful calls in a professional manner</li></ul></li></ul><p>\u00a0</p><p></p><p><b>Pay Transparency</b></p><p><br/>MVP Health Care is committed to providing competitive employee compensation and benefits packages. The base pay range provided for this role reflects our good faith compensation estimate at the time of posting. MVP adheres to pay transparency nondiscrimination principles. Specific employment offers and associated compensation will be extended individually based on several factors, including but not limited to geographic location; relevant experience, education, and training; and the nature of and demand for the role.<br/><br/>We do not request current or historical salary information from candidates.\u00a0</p><p></p>$20.00-$26.60<p></p><p><b>MVP's Inclusion Statement</b></p><p><br/>At MVP Health Care, we believe creating healthier communities begins with nurturing a healthy workplace. As an organization, we strive to create space for individuals from diverse backgrounds and all walks of life to have a voice and thrive. Our shared curiosity and connectedness make us stronger, and our unique perspectives are catalysts for creativity and collaboration.<br/>\u00a0<br/>MVP is an equal opportunity employer and recruits, employs, trains, compensates, and promotes without discrimination based on race, color, creed, national origin, citizenship, ethnicity, ancestry, sex, gender identity, gender expression, religion, age, marital status, personal appearance, sexual orientation, family responsibilities, familial status, physical or mental disability, handicapping condition, medical condition, pregnancy status, predisposing genetic characteristics or information, domestic violence victim status, political affiliation, military or veteran status, Vietnam-era or special disabled Veteran or other legally protected classifications.<br/>\u00a0</p><p>To support a safe, drug-free workplace, pre-employment criminal background checks and drug testing are part of our hiring process. If you require accommodations during the application process due to a disability, please contact our Talent team at\u00a0<a href=\"mailto:hr@mvphealthcare.com\" target=\"_blank\"><u>hr@mvphealthcare.com</u></a>.</p>",
-      "salary": {
-        "min": 20.0,
-        "max": 26.6,
-        "currency": "USD",
-        "period": "hourly",
-        "display": "$20.00 - $26.60/hr"
-      },
-      "posted_at": "2026-11-20",
-      "last_seen": "2026-11-26T16:43:45Z",
-      "expired": true
-    },
-    {
       "company": "Rezolutebio",
       "company_slug": "rezolutebio",
       "title": "Director / Senior Director, Pharmacovigilance Operations",
@@ -1633,27 +1577,6 @@
       "last_seen": "2026-11-23T17:54:14Z",
       "expired": true,
       "logo_url": "logos/exactcare.png"
-    },
-    {
-      "company": "Weareeverise",
-      "company_slug": "weareeverise|wd1|everisecareers",
-      "title": "Pharmacist Technician Supervisor",
-      "location": "Work From Home Texas",
-      "remote": true,
-      "coords": null,
-      "url": "https://weareeverise.wd1.myworkdayjobs.com/everisecareers/job/Work-From-Home-Texas/Participant-Services-Technician-Supervisor_R0034808",
-      "updated_at": "2026-11-20",
-      "is_recruiter": false,
-      "ats": "Workday",
-      "skill_level": "mid",
-      "scraped_at": "2026-11-22T15:40:44.740128Z",
-      "source": "automated",
-      "slug": "weareeverise-pharmacist-technician-supervisor-728db6",
-      "first_seen": "2026-11-22T14:26:11Z",
-      "description_html": "<h2><b><u><span>Company Overview</span></u></b></h2><p></p><p><span>Join us on our mission to elevate customer experiences for people around the world.\u00a0 As a member of the Everise family, you will be part of a global experience company that believes in being people-first, celebrating diversity and incubating innovation. Our dedication to our purpose and people is being recognized by our employees and the industry. Our 4.6/5 rating on Glassdoor and our shiny, growing wall of Best Place to Work awards is a testament to our investment in our culture. Through the power of diversity, we celebrate all cultures for their uniqueness and strengths. With 13 centers around the world and a robust work at home program, we believe great things happen when we work with people who think differently from us. Find a job you\u2019ll love today!</span></p><p><span style=\"color:#000000\">Essential Functions</span></p><p><span style=\"color:#000000\">\u00b7 Direct, coach, and develop team members through regular 1:1 meetings.</span></p><p><span style=\"color:#000000\">\u00b7 Complete performance reviews, coaching documentation, and corrective actions.</span></p><p><span style=\"color:#000000\">\u00b7 Manage staffing, schedules, queue performance, and workload balancing.</span></p><p><span style=\"color:#000000\">\u00b7 Review KPIs including Quality, AHT, Productivity, Attendance, and SLA.</span></p><p><span style=\"color:#000000\">\u00b7 Identify training opportunities and partner with Learning &amp; Development.</span></p><p><span style=\"color:#000000\">\u00b7 Handle escalated member, provider, and client concerns.</span></p><p><span style=\"color:#000000\">\u00b7 Monitor daily operational performance against SLA, productivity, quality, and schedule adherence goals.</span></p><p><span style=\"color:#000000\">\u00b7 Ensure compliance with HIPAA, CMS, state board of pharmacy requirements, and internal policies.</span></p><p><span style=\"color:#000000\">\u00b7 Use reporting to identify trends and recommend corrective actions.</span></p><p><span style=\"color:#000000\">\u00b7 Partner with Workforce Management, Training, Operations, and Leadership.</span></p><p><span style=\"color:#000000\">\u00b7 Support continuous improvement initiatives and standardization efforts.</span></p><p><span style=\"color:#000000\">\u00b7 Maintain documentation and confidentiality standards.</span></p><p><span style=\"color:#000000\">\u00b7 Participate in calibration sessions and business meetings.</span></p><p><span style=\"color:#000000\">\u00b7 Lead or support special projects as assigned.</span></p><p><span style=\"color:#000000\">\u00b7 Support non-clinical prescription processing and participant service workflows.</span></p><p><span style=\"color:#000000\">Knowledge, Skills, and Abilities</span></p><p><span style=\"color:#000000\">\u00b7 Strong written and verbal communication.</span></p><p><span style=\"color:#000000\">\u00b7 Leadership and relationship-building skills.</span></p><p><span style=\"color:#000000\">\u00b7 Critical thinking and analytical ability.</span></p><p><span style=\"color:#000000\">\u00b7 Ability to prioritize competing demands.</span></p><p><span style=\"color:#000000\">\u00b7 Experience working across multiple pharmacy systems.</span></p><p><span style=\"color:#000000\">\u00b7 Proficiency with Microsoft Office, particularly Excel.</span></p><p><span style=\"color:#000000\">\u00b7 Ability to maintain confidentiality.</span></p><p><span style=\"color:#000000\">Minimum Qualifications</span></p><p><span style=\"color:#000000\">\u00b7 High School Diploma or GED.</span></p><p><span style=\"color:#000000\">\u00b7 Three or more years of relevant PBM, specialty pharmacy, participant services, or healthcare operations experience.</span></p><p><span style=\"color:#000000\">\u00b7 Previous leadership or quality experience appropriate to the role.</span></p><p><span style=\"color:#000000\">Preferred Qualifications</span></p><p><span style=\"color:#000000\">\u00b7 Active Arizona or Texas Pharmacy Technician License.</span></p><p><span style=\"color:#000000\">\u00b7 National Pharmacy Technician Certification (CPhT).</span></p><p><span style=\"color:#000000\">\u00b7 PBM or specialty pharmacy experience.</span></p><p><span style=\"color:#000000\">\u00b7 Call center healthcare operations experience.</span></p><p><span style=\"color:#000000\">\u00b7 Lean/Six Sigma or process improvement exposure.</span></p><p><span style=\"color:#000000\">\u00b7 Experience presenting operational metrics.</span></p><p><span style=\"color:#000000\">Performance Measures</span></p><p><span style=\"color:#000000\">\u00b7 Quality audit performance</span></p><p><span style=\"color:#000000\">\u00b7 Productivity and throughput</span></p><p><span style=\"color:#000000\">\u00b7 Service Level (SLA) attainment</span></p><p><span style=\"color:#000000\">\u00b7 Attendance and schedule adherence</span></p><p><span style=\"color:#000000\">\u00b7 Compliance and documentation accuracy</span></p><p><span style=\"color:#000000\">\u00b7 Customer experience</span></p><p><span style=\"color:#000000\">\u00b7 Coaching effectiveness and continuous improvement</span></p><p><span style=\"color:#000000\">Work Environment &amp; Physical Requirements</span></p><p><span style=\"color:#000000\">Fast-paced, computer-based participant services environment requiring prolonged sitting, frequent computer use, telephone communication, and the ability to manage multiple priorities while maintaining accuracy and professionalism.</span></p><p style=\"text-align:left\">If you\u2019ve got the skills to succeed and the motivation to make it happen, we look forward to hearing from you.</p>",
-      "posted_at": "2026-11-20",
-      "last_seen": "2026-11-23T17:54:14Z",
-      "expired": true
     },
     {
       "company": "ExactCare",
@@ -1813,50 +1736,6 @@
       "slug": "career-opportunities-utilization-management-clinical-pharmacist-ii-c8ea3f",
       "first_seen": "2026-09-20T11:08:39Z",
       "last_seen": "2026-11-20T15:16:48Z",
-      "expired": true
-    },
-    {
-      "company": "Oruka",
-      "company_slug": "oruka",
-      "title": "Pharmacovigilance Scientist",
-      "location": "Menlo Park, California, United States; Remote; Waltham, Massachusetts, United States",
-      "remote": true,
-      "coords": null,
-      "url": "https://job-boards.greenhouse.io/oruka/jobs/5435069008",
-      "absolute_url": "https://job-boards.greenhouse.io/oruka/jobs/5435069008",
-      "departments": [],
-      "id": 5435069008,
-      "updated_at": "2026-11-06T08:13:17-05:00",
-      "is_recruiter": false,
-      "ats": "Greenhouse",
-      "skill_level": "mid",
-      "scraped_at": "2026-11-18T16:40:58.268538Z",
-      "source": "automated",
-      "slug": "oruka-pharmacovigilance-scientist-8da3af",
-      "first_seen": "2026-11-19T15:36:52Z",
-      "last_seen": "2026-11-19T15:36:52Z",
-      "expired": true
-    },
-    {
-      "company": "Care Metx",
-      "company_slug": "1ca6e21b-05e4-4ea7-96a8-e7c653b166e0",
-      "title": "Data Entry Coordinator-Pharmacy Tech",
-      "location": "Remote Worker - TX or KY",
-      "remote": true,
-      "coords": null,
-      "url": "https://recruiting.paylocity.com/recruiting/Jobs/Details/4658864",
-      "absolute_url": "https://recruiting.paylocity.com/recruiting/Jobs/Details/4658864",
-      "departments": [],
-      "id": 4658864,
-      "updated_at": "2026-11-11T13:50:05-06:00",
-      "is_recruiter": false,
-      "ats": "Paylocity",
-      "skill_level": "entry",
-      "scraped_at": "2026-11-18T17:16:24.696375Z",
-      "source": "automated",
-      "slug": "care-metx-data-entry-coordinator-pharmacy-tech-8a1ae3",
-      "first_seen": "2026-11-14T13:21:37Z",
-      "last_seen": "2026-11-19T15:36:52Z",
       "expired": true
     }
   ]
